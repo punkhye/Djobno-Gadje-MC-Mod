@@ -1,0 +1,18 @@
+{
+  "batut_song": {
+    "sounds": [
+      {
+        "name": "djobnogadje:batut_song",
+        "stream": true
+      }
+    ]
+  },
+  "djobnogadje_song": {
+    "sounds": [
+      {
+        "name": "djobnogadje:djobnogadje_song",
+        "stream": true
+      }
+    ]
+  }
+}

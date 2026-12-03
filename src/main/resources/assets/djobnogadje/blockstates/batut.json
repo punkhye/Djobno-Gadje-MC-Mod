@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "connect_north=false,connect_south=false,connect_east=false,connect_west=false": {
+      "model": "djobnogadje:block/batut"
+    },
+    "connect_north=true,connect_south=false,connect_east=false,connect_west=false": {
+      "model": "djobnogadje:block/batut_connected_north"
+    },
+    "connect_north=false,connect_south=true,connect_east=false,connect_west=false": {
+      "model": "djobnogadje:block/batut_connected_south"
+    },
+    "connect_north=false,connect_south=false,connect_east=true,connect_west=false": {
+      "model": "djobnogadje:block/batut_connected_east"
+    },
+    "connect_north=false,connect_south=false,connect_east=false,connect_west=true": {
+      "model": "djobnogadje:block/batut_connected_west"
+    },
+    "connect_north=true,connect_south=true,connect_east=false,connect_west=false": {
+      "model": "djobnogadje:block/batut_connected_north_south"
+    },
+    "connect_north=true,connect_south=false,connect_east=true,connect_west=false": {
+      "model": "djobnogadje:block/batut_connected_north_east"
+    },
+    "connect_north=true,connect_south=false,connect_east=false,connect_west=true": {
+      "model": "djobnogadje:block/batut_connected_north_west"
+    },
+    "connect_north=false,connect_south=true,connect_east=true,connect_west=false": {
+      "model": "djobnogadje:block/batut_connected_south_east"
+    },
+    "connect_north=false,connect_south=true,connect_east=false,connect_west=true": {
+      "model": "djobnogadje:block/batut_connected_south_west"
+    },
+    "connect_north=false,connect_south=false,connect_east=true,connect_west=true": {
+      "model": "djobnogadje:block/batut_connected_east_west"
+    },
+    "connect_north=true,connect_south=true,connect_east=true,connect_west=false": {
+      "model": "djobnogadje:block/batut_connected_north_south_east"
+    },
+    "connect_north=true,connect_south=true,connect_east=false,connect_west=true": {
+      "model": "djobnogadje:block/batut_connected_north_south_west"
+    },
+    "connect_north=true,connect_south=false,connect_east=true,connect_west=true": {
+      "model": "djobnogadje:block/batut_connected_north_east_west"
+    },
+    "connect_north=false,connect_south=true,connect_east=true,connect_west=true": {
+      "model": "djobnogadje:block/batut_connected_south_east_west"
+    },
+    "connect_north=true,connect_south=true,connect_east=true,connect_west=true": {
+      "model": "djobnogadje:block/batut_connected_all"
+    }
+  }
+}
